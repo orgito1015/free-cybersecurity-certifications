@@ -1,0 +1,13 @@
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python / Node (if someone builds tooling)
+node_modules/
+__pycache__/
+*.pyc

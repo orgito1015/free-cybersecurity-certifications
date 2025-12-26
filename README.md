@@ -57,6 +57,9 @@ For more detailed breakdowns, see the files inside the [`courses/`](./courses) a
   🔗 https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst  
   SOC workflows, SIEM analysis, network defense, and incident response. Certificate is paid, but all training content is **free to audit**.
 
+- **Windows API for Red Team Introduction**  
+  🔗 https://courses.redteamleaders.com/
+Unlock the power of the Windows API for offensive security. This course provides red teamers and advanced cybersecurity professionals with practical knowledge on Windows internals, syscall manipulation, API unhooking, and memory execution. From foundational C++ interaction to real-world offensive use cases like LSASS dumping, direct and indirect syscalls, this course prepares you to leverage native Windows capabilities in stealthy and effective operations.
 ---
 
 ## 🛡️ Hands-On Cybersecurity Labs

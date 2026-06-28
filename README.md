@@ -1,4 +1,4 @@
-# Free Cybersecurity Courses & Certifications 🚀
+# Free Cybersecurity Courses & Certifications 
 
 [![Awesome](https://img.shields.io/badge/list-cybersecurity-blue)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)]()
